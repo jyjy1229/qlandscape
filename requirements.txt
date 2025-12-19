@@ -1,0 +1,31 @@
+# qlandscape requirements
+
+# Core scientific computing
+numpy>=1.21.0
+scipy>=1.7.0
+
+# JAX ecosystem (for quantum models)
+jax>=0.4.0
+jaxlib>=0.4.0
+
+# Optimization
+optax>=0.1.0
+
+# Visualization
+matplotlib>=3.5.0
+
+# Configuration
+pyyaml>=6.0
+
+# Progress bars
+tqdm>=4.60.0
+
+# Numba (used by fbm-classical-training)
+numba>=0.55.0
+
+# IQP optimizer (install from: https://github.com/XanaduAI/iqpopt)
+# iqpopt  # Install separately: pip install git+https://github.com/XanaduAI/iqpopt.git
+
+# Note: fbm-classical-training must be on PYTHONPATH
+# Clone from the paper repository and add to PYTHONPATH
+
